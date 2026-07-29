@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vôlei na Veia | O melhor do voleibol</title>
+    <style>
+        /* --- ESTILOS DO BLOG (CSS) --- */
+        :root {
+            --cor-primaria: #004aad; /* Azul forte */
+            --cor-secundaria: #ffde59; /* Amarelo vibrante */
+            --cor-fundo: #f4f7f6;
+            --cor-texto: #333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: var(--cor-primaria);
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 5px solid var(--cor-secundaria);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--cor-secundaria);
+            font-weight: bold;
+        }
+
+        /* Menu de Navegação */
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 1rem 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--cor-secundaria);
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        /* Área dos Posts */
+        main {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .post {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--cor-secundaria);
+        }
+
+        .post h2 {
+            color: var(--cor-primaria);
+            margin-bottom: 10px;
+        }
+
+        .data-post {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .btn-leia-mais {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px;
+            background-color: var(--cor-primaria);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-leia-mais:hover {
+            background-color: #003380;
+        }
+
+        /* Barra Lateral (Sidebar) */
+        aside {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .widget {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .widget h3 {
+            color: var(--cor-primaria);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--cor-secundaria);
+            padding-bottom: 5px;
+        }
+
+        .widget ul {
+            list-style: none;
+        }
+
+        .widget ul li {
+            margin-bottom: 10px;
+        }
+
+        .widget ul li a {
+            color: var(--cor-texto);
+            text-decoration: none;
+        }
+
+        .widget ul li a:hover {
+            color: var(--cor-primaria);
+            font-weight: bold;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--cor-primaria);
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 20px;
+            border-top: 5px solid var(--cor-secundaria);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🏐 Vôlei na Veia</h1>
+        <p>Manchete, bloqueio e muito ace!</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Superliga</a>
+        <a href="#">Seleção Brasileira</a>
+        <a href="#">Dicas de Treino</a>
+        <a href="#">Sobre Mim</a>
+    </nav>
+
+    <div class="container">
+        
+        <main>
+            <article class="post">
+                <h2>Como melhorar sua manchete em 5 passos</h2>
+                <span class="data-post">Publicado em 29 de Julho de 2026</span>
+                <p>A manchete é a base da recepção e da defesa no voleibol. Sem ela, o levantador não consegue trabalhar e o ataque não flui. Neste post, vou te mostrar os segredos para manter os braços firmes e fazer a bola chegar redonda no levantador!</p>
+                <a href="#" class="btn-leia-mais">Ler artigo completo</a>
+            </article>
+
+            <article class="post">
+                <h2>Análise: Os favoritos para a próxima Superliga</h2>
+                <span class="data-post">Publicado em 25 de Julho de 2026</span>
+                <p>A temporada está chegando e as equipes já estão se reforçando. Quem montou o melhor elenco? Quem são as promessas que vão brilhar nas quadras este ano? Confere aqui a nossa análise completa dos times.</p>
+                <a href="#" class="btn-leia-mais">Ler artigo completo</a>
+            </article>
+        </main>
+
+        <aside>
+            <div class="widget">
+                <h3>Sobre o Blog</h3>
+                <p>E aí, galera! Aqui é o espaço para quem respira vôlei 24 horas por dia. Análises, dicas e muita resenha sobre o esporte mais top das galáxias.</p>
+            </div>
+
+            <div class="widget">
+                <h3>Tópicos Populares</h3>
+                <ul>
+                    <li><a href="#">🏐 Fundamentos do Vôlei</a></li>
+                    <li><a href="#">🏆 Campeonatos</a></li>
+                    <li><a href="#">👟 Tênis e Equipamentos</a></li>
+                    <li><a href="#">💪 Preparação Física</a></li>
+                </ul>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Blog Vôlei na Veia. Feito com muita paixão pelo esporte! 🏐</p>
+    </footer>
+
+</body>
+</html>
